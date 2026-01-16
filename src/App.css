@@ -1,0 +1,144 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.App-header {
+  padding: 2rem;
+  color: white;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Navigation Tabs */
+.tabs {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid transparent;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.tabs button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.tabs button.active {
+  background: #61dafb;
+  color: #282c34;
+  border-color: #61dafb;
+}
+
+/* Content Area */
+.content {
+  margin: 2rem auto;
+  max-width: 800px;
+}
+
+/* User Grid */
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+/* Explanation Box */
+.explanation {
+  background: rgba(97, 218, 251, 0.2);
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-top: 2rem;
+  border-left: 4px solid #61dafb;
+}
+
+.explanation h3 {
+  color: #61dafb;
+  margin-bottom: 0.5rem;
+}
+
+.explanation p {
+  color: white;
+  font-size: 1.1rem;
+}
+
+/* General Button Styles */
+button {
+  background: #61dafb;
+  color: #282c34;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #4fc3f7;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Learning Section */
+.learning-section {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 10px;
+  margin: 3rem auto;
+  max-width: 600px;
+  backdrop-filter: blur(10px);
+}
+
+.learning-section h2 {
+  color: #61dafb;
+  margin-bottom: 1rem;
+}
+
+.learning-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.learning-section li {
+  padding: 0.5rem;
+  font-size: 1.1rem;
+  text-align: left;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .tabs {
+    flex-direction: column;
+  }
+
+  .user-grid {
+    grid-template-columns: 1fr;
+  }
+}

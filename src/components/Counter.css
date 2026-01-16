@@ -1,0 +1,31 @@
+.counter {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  margin: 1rem 0;
+}
+
+.counter h2 {
+  margin-bottom: 1rem;
+  color: #61dafb;
+}
+
+.counter-display {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 1.5rem 0;
+  color: white;
+}
+
+.counter-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.counter-buttons button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+}
